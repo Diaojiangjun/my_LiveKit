@@ -1,0 +1,16 @@
+{
+  "name": "livekit-token-server-vercel",
+  "version": "1.0.0",
+  "description": "A light-weight Serverless Token generator for LiveKit running on Vercel.",
+  "main": "api/get-token.js",
+  "scripts": {
+    "start": "node api/get-token.js"
+  },
+  "dependencies": {
+    "livekit-server-sdk": "^2.9.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "private": true
+}
